@@ -1,0 +1,4 @@
+vhdl xil_defaultlib  \
+"../../../../QPSK_sendpro.srcs/sources_1/ip/mul_mod/sim/mul_mod.vhd" \
+
+nosort

@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.srcs/sources_1/ip/ila/sim/ila.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ila
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.srcs/sources_1/ip/senddata_rom/sim/senddata_rom.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module senddata_rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.srcs/sources_1/new/qpsk_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module qpsk_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.srcs/sim_1/new/qpsk_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module qpsk_tb

@@ -1,0 +1,1 @@
+dds_compiler_sin.vhd,vhdl,xil_defaultlib,../../../../QPSK_sendpro.srcs/sources_1/ip/dds_compiler_sin/sim/dds_compiler_sin.vhd,

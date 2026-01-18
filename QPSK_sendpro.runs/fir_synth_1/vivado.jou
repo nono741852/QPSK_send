@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Wed Jul 24 14:24:50 2024
+# Process ID: 17372
+# Current directory: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/fir_synth_1
+# Command line: vivado.exe -log fir.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fir.tcl
+# Log file: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/fir_synth_1/fir.vds
+# Journal file: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/fir_synth_1\vivado.jou
+#-----------------------------------------------------------
+source fir.tcl -notrace

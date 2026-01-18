@@ -1,0 +1,8 @@
+xpm_cdc.sv,systemverilog,xil_defaultlib,../../../../../../env/Xilinx/Vivado/2019.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+xpm_memory.sv,systemverilog,xil_defaultlib,../../../../../../env/Xilinx/Vivado/2019.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+xpm_VCOMP.vhd,vhdl,xpm,../../../../../../env/Xilinx/Vivado/2019.1/data/ip/xpm/xpm_VCOMP.vhd,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+xbip_utils_v3_0_vh_rfs.vhd,vhdl,xbip_utils_v3_0_10,../../../ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+axi_utils_v2_0_vh_rfs.vhd,vhdl,axi_utils_v2_0_6,../../../ipstatic/hdl/axi_utils_v2_0_vh_rfs.vhd,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+fir_compiler_v7_2_vh_rfs.vhd,vhdl,fir_compiler_v7_2_12,../../../ipstatic/hdl/fir_compiler_v7_2_vh_rfs.vhd,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+fir.vhd,vhdl,xil_defaultlib,../../../../QPSK_sendpro.srcs/sources_1/ip/fir/sim/fir.vhd,incdir="../../../../QPSK_sendpro.srcs/sources_1/ip/fir/cmodel"
+glbl.v,Verilog,xil_defaultlib,glbl.v

@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../QPSK_sendpro.srcs/sources_1/ip/mul_mod/sim/mul_mod.vhd" \
+"../../../../QPSK_sendpro.srcs/sources_1/ip/dds_compiler_sin/sim/dds_compiler_sin.vhd" \
+"../../../../QPSK_sendpro.srcs/sources_1/ip/dds_compiler/sim/dds_compiler.vhd" \
+"../../../../QPSK_sendpro.srcs/sources_1/ip/fir/sim/fir.vhd" \
+
+# Do not sort compile order
+nosort

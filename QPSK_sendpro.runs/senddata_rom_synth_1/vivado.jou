@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Sun Jul 21 12:59:13 2024
+# Process ID: 10888
+# Current directory: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/senddata_rom_synth_1
+# Command line: vivado.exe -log senddata_rom.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source senddata_rom.tcl
+# Log file: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/senddata_rom_synth_1/senddata_rom.vds
+# Journal file: D:/ryno/ryno/VERILOG_BPSK/QPSK_sendpro/QPSK_sendpro.runs/senddata_rom_synth_1\vivado.jou
+#-----------------------------------------------------------
+source senddata_rom.tcl -notrace
